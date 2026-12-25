@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <!-- tiled windows, gruvbox -->
-  <rect width="100" height="100" rx="20" fill="#1d2021"/>
-  <rect x="14" y="14" width="40" height="72" rx="9" fill="#fe8019"/>
-  <rect x="60" y="14" width="26" height="33" rx="9" fill="#8ec07c"/>
-  <rect x="60" y="53" width="26" height="33" rx="9" fill="#fabd2f"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><circle cx="30" cy="31" r="25" fill="#e2260f"/><g fill="none" stroke="#8f1408" stroke-width="2.6" stroke-linecap="round"><path d="M8 24c12-10 31-11 46 0M6 33c14-9 34-9 49 2M10 44c12-6 28-6 40 3"/><path d="M22 8c-7 14-6 32 4 47M34 6c-6 15-5 34 5 48"/></g><path d="M44 51c6 6 11 6 18 4" fill="none" stroke="#e2260f" stroke-width="4" stroke-linecap="round"/></svg>
